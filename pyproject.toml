@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "isort>=9.0.2",
+    "langchain>=1.5.2",
     "langchain-anthropic>=1.7.13",
     "langchain-mcp-adapters>=0.3.2",
     "langchain-openai>=1.8.5",
